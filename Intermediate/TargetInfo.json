@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "Petrovich",
+			"Path": "..\\Source\\Petrovich.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "PetrovichEditor",
+			"Path": "..\\Source\\PetrovichEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

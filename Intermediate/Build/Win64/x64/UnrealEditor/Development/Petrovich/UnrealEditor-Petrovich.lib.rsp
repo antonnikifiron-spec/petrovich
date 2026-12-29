@@ -1,0 +1,15 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/experimental:deterministic
+/DEF
+/NAME:"UnrealEditor-Petrovich.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"C:/Games/Petrovich/Intermediate/Build/Win64/x64/PetrovichEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.h.obj"
+"C:/Games/Petrovich/Intermediate/Build/Win64/x64/UnrealEditor/Development/Petrovich/Module.Petrovich.gen.cpp.obj"
+"C:/Games/Petrovich/Intermediate/Build/Win64/x64/UnrealEditor/Development/Petrovich/Game.cpp.obj"
+"C:/Games/Petrovich/Intermediate/Build/Win64/x64/UnrealEditor/Development/Petrovich/Menu.cpp.obj"
+"C:/Games/Petrovich/Intermediate/Build/Win64/x64/UnrealEditor/Development/Petrovich/PerModuleInline.gen.cpp.obj"
+/OUT:"C:/Games/Petrovich/Intermediate/Build/Win64/x64/UnrealEditor/Development/Petrovich/UnrealEditor-Petrovich.lib"

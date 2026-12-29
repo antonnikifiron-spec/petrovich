@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Config">
+      <UniqueIdentifier>{FA535FFB-25E1-3D20-B416-52F9BE21E06E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Petrovich.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{F31BBDD1-B3E8-3BCC-9652-680E16935819}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\Petrovich.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\PetrovichEditor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <Filter Include="Source\Petrovich">
+      <UniqueIdentifier>{B4BCD8CE-E0EF-3D43-9915-1A557C6BED46}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Petrovich\Game.cpp">
+      <Filter>Source\Petrovich</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Petrovich\Game.h">
+      <Filter>Source\Petrovich</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Petrovich\Menu.cpp">
+      <Filter>Source\Petrovich</Filter>
+    </ClCompile>
+    <None Include="..\..\Source\Petrovich\Petrovich.Build.cs">
+      <Filter>Source\Petrovich</Filter>
+    </None>
+    <None Include="..\..\ðºðÿðóðÉðÖ.txt" />
+    <None Include="..\..\ðÜðÉðÜ_ð×ðæðØð×ðÆðÿðóð¼.txt" />
+  </ItemGroup>
+</Project>

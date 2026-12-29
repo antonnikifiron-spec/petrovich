@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"C:\\Games\\Petrovich\\Source\\Petrovich\\Petrovich.Build.cs",
+		"C:\\Games\\Petrovich\\Source\\Petrovich.Target.cs",
+		"C:\\Games\\Petrovich\\Source\\PetrovichEditor.Target.cs"
+	],
+	"EngineVersion": "5.9.0"
+}

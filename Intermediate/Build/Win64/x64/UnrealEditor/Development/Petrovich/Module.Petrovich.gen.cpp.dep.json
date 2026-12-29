@@ -1,0 +1,32 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\games\\petrovich\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\petrovich\\module.petrovich.gen.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\games\\petrovich\\intermediate\\build\\win64\\x64\\petrovicheditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\games\\petrovich\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\petrovich\\definitions.petrovich.h",
+            "c:\\games\\petrovich\\intermediate\\build\\win64\\unrealeditor\\inc\\petrovich\\uht\\game.gen.cpp",
+            "c:\\games\\petrovich\\source\\petrovich\\game.h",
+            "c:\\users\\user\\epic games\\ue_5.9\\engine\\source\\runtime\\engine\\classes\\gameframework\\character.h",
+            "c:\\users\\user\\epic games\\ue_5.9\\engine\\source\\runtime\\engine\\classes\\gameframework\\charactermovementreplication.h",
+            "c:\\users\\user\\epic games\\ue_5.9\\engine\\source\\runtime\\net\\core\\public\\net\\core\\nettoken\\nettokenexportcontext.h",
+            "c:\\users\\user\\epic games\\ue_5.9\\engine\\source\\runtime\\net\\iris\\public\\iris\\serialization\\irisobjectreferencepackagemap.h",
+            "c:\\users\\user\\epic games\\ue_5.9\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\iriscore\\uht\\irisobjectreferencepackagemap.generated.h",
+            "c:\\users\\user\\epic games\\ue_5.9\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\charactermovementreplication.generated.h",
+            "c:\\users\\user\\epic games\\ue_5.9\\engine\\source\\runtime\\engine\\classes\\gameframework\\rootmotionsource.h",
+            "c:\\users\\user\\epic games\\ue_5.9\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\rootmotionsource.generated.h",
+            "c:\\users\\user\\epic games\\ue_5.9\\engine\\source\\runtime\\engine\\classes\\interfaces\\movementbaseinterface.h",
+            "c:\\users\\user\\epic games\\ue_5.9\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\movementbaseinterface.generated.h",
+            "c:\\users\\user\\epic games\\ue_5.9\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\character.generated.h",
+            "c:\\users\\user\\epic games\\ue_5.9\\engine\\source\\runtime\\engine\\classes\\gameframework\\gamemodebase.h",
+            "c:\\users\\user\\epic games\\ue_5.9\\engine\\source\\runtime\\engine\\classes\\engine\\serverstatreplicator.h",
+            "c:\\users\\user\\epic games\\ue_5.9\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\serverstatreplicator.generated.h",
+            "c:\\users\\user\\epic games\\ue_5.9\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\gamemodebase.generated.h",
+            "c:\\games\\petrovich\\intermediate\\build\\win64\\unrealeditor\\inc\\petrovich\\uht\\game.generated.h",
+            "c:\\games\\petrovich\\intermediate\\build\\win64\\unrealeditor\\inc\\petrovich\\uht\\petrovich.init.gen.cpp"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

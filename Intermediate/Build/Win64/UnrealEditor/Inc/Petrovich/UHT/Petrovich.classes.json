@@ -1,0 +1,12 @@
+{
+  "Classes": [
+    "Hero",
+    "HorrorGameMode",
+    "House",
+    "Petrovich"
+  ],
+  "Structs": [],
+  "Enums": [],
+  "Delegates": [],
+  "ScriptNames": {}
+}

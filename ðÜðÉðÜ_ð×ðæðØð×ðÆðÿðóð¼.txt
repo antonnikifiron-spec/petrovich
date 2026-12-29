@@ -1,0 +1,8 @@
+1. Закрыть Unreal Editor.
+2. Распаковать этот архив ПОВЕРХ папки проекта (где лежит Petrovich.uproject), согласиться на замену файлов.
+3. Правой кнопкой по Petrovich.uproject -> Generate Visual Studio project files.
+4. Открыть Petrovich.uproject, на вопрос о сборке ответить Yes.
+5. Дождаться импорта бутылки и скелета, нажать Play.
+
+Меню: M, P или Tab.
+Если сборка не прошла: открыть Petrovich.sln, Build, прислать текст первой ошибки.

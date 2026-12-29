@@ -1,0 +1,9 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.Petrovich.gen.cpp.obj": [
+			"Game.gen.cpp.obj",
+			"Petrovich.init.gen.cpp.obj"
+		]
+	}
+}

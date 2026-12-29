@@ -1,0 +1,17 @@
+{
+  "BuildId": "61469031",
+  "Modules": {
+    "Petrovich": {
+      "Classes": [
+        "Hero",
+        "HorrorGameMode",
+        "House",
+        "Petrovich"
+      ],
+      "Structs": [],
+      "Enums": [],
+      "Delegates": [],
+      "ScriptNames": {}
+    }
+  }
+}

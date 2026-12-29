@@ -1,0 +1,14 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\games\\petrovich\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\petrovich\\permoduleinline.gen.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\games\\petrovich\\intermediate\\build\\win64\\x64\\petrovicheditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\games\\petrovich\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\petrovich\\definitions.petrovich.h",
+            "c:\\users\\user\\epic games\\ue_5.9\\engine\\source\\runtime\\core\\public\\hal\\permoduleinline.inl"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
